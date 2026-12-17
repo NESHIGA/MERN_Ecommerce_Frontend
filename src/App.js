@@ -1,10 +1,10 @@
 // import React from 'react'
-import Ordertracking from './Phase 3/Ordertracking.js'
-import Chip from './Phase 3/Chip.js'
-import Demo from './Phase 3/Demo.js'
-import MongoData from './Phase 3/MongoData.js'
-import Form from './Phase 3/Form.js'
-import DataSharing from './Phase 3/DataSharing.js'
+// import Ordertracking from './Phase 3/Ordertracking.js'
+// import Chip from './Phase 3/Chip.js'
+// import Demo from './Phase 3/Demo.js'
+// import MongoData from './Phase 3/MongoData.js'
+// import Form from './Phase 3/Form.js'
+// import DataSharing from './Phase 3/DataSharing.js'
 import MiniEcommerce from './MERN Test/MiniEcommerce.js'
 import React, { useState } from 'react';
 import AdminPage from './MERN Test/AdminPage'; 
